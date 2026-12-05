@@ -1,0 +1,19 @@
+{
+  "name": "dinedesk",
+  "version": "1.0.0",
+  "description": "DineDesk - dine-in restaurant management system (tables, POS, kitchen display, reservations, inventory, reports)",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0",
+    "nodemon": "^3.1.14"
+  }
+}
